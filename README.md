@@ -1,23 +1,7 @@
 <p align="center">
-  <span style="color: #bbbdbf;">"</span>
-  <span style="color: #db4d54;">HERE I GO!!!! WATCH ME FLY, [MAMA]!!!!</span>
-  <span style="color: #bbbdbf;">"</span><br>
-  <img src="https://file.garden/Ztfe_nOngl0iXHfk/Untitled41_20250628162121.png" width="750"/><br>
-  <span style="color: #efddc5;">⌒</span>
-  <span style="color: #134d16;">𝗕</span>
-  <span style="color: #efddc5;">R</span>
-  <span style="color: #134d16;">I</span>
-  <span style="color: #c5c4c2;">T</span>
-  <span style="color: #486a4e;">E</span>
-  <span style="color: #efddc5;">, 🇴​​🇷​ 🇨​​🇦​​🇲​</span><br>
-  ┼─ <span style="color: #efddc5;">he</span>
-  <span style="color: #bbbdbf;">★</span>
-  <span style="color: #276f35;">him</span>
-</p>
-<p align="center">
-  <img src="https://file.garden/Ztfe_nOngl0iXHfk/Untitled32.2025.03.21-13.51_20250628161834.png" width="700"/><br>
-  <a href="https://britezs.straw.page/" target="_blank">strawpage</a> ★ 
-  <a href="https://brite.atabook.org/" target="_blank">atabook</a><br>
-  <img src="https://file.garden/Ztfe_nOngl0iXHfk/Untitled41_20250628162123.png" width="750"/><br>
-  <img src="https://komarev.com/ghpvc/?username=BRITEzs&color=green" alt="Profile Views"/><br>
+  <img src="https://file.garden/Ztfe_nOngl0iXHfk/Untitled1151_20261218133451.png" width="450"/><br><br>
+  <a href="https://climmy.straw.page/" target="_blank">strawpage</a>   $\color{#fff9ed}{\textsf{★}}$  
+  <a href="https://jimmyvalmer.atabook.org/" target="_blank">atabook</a>   $\color{#fff9ed}{\textsf{★}}$  
+  <a href="https://colormytree.me/2026/01JFCJMKZTPJ5SS1JETNGY784C" target="_blank">colormytree</a><br><br>
+  <img src="https://komarev.com/ghpvc/?username=BRITEzs&color=6d5f6a" alt="clean my bellay"/><br>
 </p>
