@@ -12,7 +12,7 @@
         <summary><code>info</code></summary>
         hello you can call me joel & i am a fictive of guess who. if we're using an mcyt skin assume that im fronting<br><br>
         c+h is very enc no matter who you are please sit with me im freezing. same applies for kisses and just<br>interacting in general i crave human interaction go ahead and have a chat with me i dont bite<br><br>
-        i dont have a dni unless youre under 15 and i block + hide freely. sourcemates iwc and do not treat me as<br>my source i am firmly against the idea of befriending someone just because you share a source with them.<br>doubles are free to interact as i do not believe you can be a "double" of another fictive. all the deer (joels)<br><br>
+        i dont have a dni unless youre under 14 and i block + hide freely. sourcemates iwc and do not treat me as<br>my source i am firmly against the idea of befriending someone just because you share a source with them.<br>doubles are free to interact as i do not believe you can be a "double" of another fictive. all the deer (joels)<br><br>
         ok youve read everything come cuddle with me now chop chop
       </details>
     </td>
